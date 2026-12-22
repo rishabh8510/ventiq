@@ -1,0 +1,384 @@
+{
+  "brand": {
+    "name": "Ventiq",
+    "logoWhite": "/images/logo-wide-white.png",
+    "logoDark": "/images/logo-wide.png",
+    "favicon": "/images/favicon.png",
+    "phone": "+01 7500 500 88",
+    "phoneAlt": "+880 1998-900100",
+    "footerPhone": "+10500-55-900",
+    "email": "Finclix@help.us",
+    "address": "44 Danwers, NY City, USA, 70-102"
+  },
+  "navigation": [
+    { "name": "Home", "href": "#" },
+    { "name": "About", "href": "#about" },
+    { "name": "Services", "href": "#services" },
+    { "name": "Projects", "href": "#projects" },
+    { "name": "Pricing", "href": "#pricing" },
+    { "name": "Blog", "href": "#blog" },
+    { "name": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "badge": "Investor Readiness",
+    "title": "Guiding Growth Through Strategic Funding",
+    "description": "Strategic venture capital consulting, fundraising support, investor readiness, and growth advisory services for startups and investors.",
+    "primaryBtn": {
+      "text": "Discover More",
+      "href": "#about"
+    },
+    "secondaryBtn": {
+      "text": "Get Your Free VC Consultation",
+      "href": "#contact"
+    },
+    "badgeYear": "25+",
+    "badgeText": "Years of Experience in VC & Equity",
+    "bannerImage": "/images/blog3.jpg"
+  },
+  "services": {
+    "subtitle": "Services We Provide",
+    "title": "Expert guidance for founders and investors at every stage",
+    "items": [
+      {
+        "id": "seed-series-a",
+        "title": "Seed & Series A Advisory",
+        "icon": "target",
+        "description": "Expert guidance for early-stage founders navigating their first institutional funding rounds with precision.",
+        "points": [
+          "Proven record of successful fundraising",
+          "Every startup deserves strategic capital",
+          "Building investor-ready businesses"
+        ],
+        "buttonText": "Book Consultation",
+        "link": "#contact"
+      },
+      {
+        "id": "exit-strategy",
+        "title": "Exit Strategy Advisory",
+        "icon": "rocket",
+        "description": "Comprehensive M&A readiness and strategic exit roadmap designed to maximize founder and investor valuation.",
+        "points": [
+          "Proven record of successful fundraising",
+          "Every startup deserves strategic capital",
+          "Building investor-ready businesses"
+        ],
+        "buttonText": "Book Consultation",
+        "link": "#contact"
+      },
+      {
+        "id": "growth-equity",
+        "title": "Growth Equity Strategy",
+        "icon": "chart",
+        "description": "Scaling frameworks and cap table optimization for scale-ups preparing for multi-million dollar expansion rounds.",
+        "points": [
+          "Proven record of successful fundraising",
+          "Every startup deserves strategic capital",
+          "Building investor-ready businesses"
+        ],
+        "buttonText": "Book Consultation",
+        "link": "#contact"
+      },
+      {
+        "id": "lp-relations",
+        "title": "LP Relations Structuring",
+        "icon": "users",
+        "description": "Institutional GP-LP governance models, quarterly reporting standards, and capital call management systems.",
+        "points": [
+          "Proven record of successful fundraising",
+          "Every startup deserves strategic capital",
+          "Building investor-ready businesses"
+        ],
+        "buttonText": "Book Consultation",
+        "link": "#contact"
+      }
+    ],
+    "bottomLink": "Know All Services"
+  },
+  "about": {
+    "subtitle": "About Company",
+    "title": "Your trusted partner for all VC advisory needs",
+    "description": "Delivering trusted VC consulting with expert advisors and dependable service for founders and investors at every stage.",
+    "features": [
+      {
+        "title": "Reliable Deal Delivery",
+        "desc": "Quality deal flow is essential for building strong, enduring market leaders."
+      },
+      {
+        "title": "Modern Solutions",
+        "desc": "Modern AI-driven valuation modeling and institutional readiness audits."
+      }
+    ],
+    "phone": "+880 1998-900100",
+    "phoneLabel": "Call to Any Question",
+    "buttonText": "More About Us",
+    "experience": "25+",
+    "experienceText": "Years Of Experience",
+    "images": {
+      "main": "/images/ab1.jpg",
+      "side1": "/images/ab2.jpg",
+      "side2": "/images/ab3.jpg"
+    }
+  },
+  "projects": {
+    "subtitle": "Real Results",
+    "title": "Real Results for Portfolio Companies",
+    "items": [
+      {
+        "id": 1,
+        "title": "Fintech Scale-Up",
+        "category": "Venture Capital",
+        "raised": "$45M Series B",
+        "image": "/images/project-vendiq1.jpg"
+      },
+      {
+        "id": 2,
+        "title": "Consumer Tech",
+        "category": "Seed & Pre-Series A",
+        "raised": "$12M Seed",
+        "image": "/images/project-vendiq2.jpg"
+      },
+      {
+        "id": 3,
+        "title": "Orion Capital",
+        "category": "Fund Structuring",
+        "raised": "$120M LP Fund",
+        "image": "/images/project-vendiq3.jpg"
+      },
+      {
+        "id": 4,
+        "title": "SaaS Series B",
+        "category": "Growth Equity",
+        "raised": "$30M Growth",
+        "image": "/images/bg3.jpg"
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "subtitle": "Why Choose Us",
+    "title": "Strategic Partner for Venture Capital Success",
+    "items": [
+      {
+        "title": "Hassle-Free Fundraising",
+        "desc": "We handle every aspect of your fundraising journey, from investor targeting to term sheet negotiation and deal closing."
+      },
+      {
+        "title": "Fund Management Expertise",
+        "desc": "We handle every aspect of your fundraising journey, from investor targeting to term sheet negotiation and deal closing."
+      },
+      {
+        "title": "No Hidden Fees",
+        "desc": "We handle every aspect of your fundraising journey, from investor targeting to term sheet negotiation and deal closing."
+      },
+      {
+        "title": "Expert Team Members",
+        "desc": "We handle every aspect of your fundraising journey, from investor targeting to term sheet negotiation and deal closing."
+      }
+    ]
+  },
+  "pricing": {
+    "subtitle": "Pricing Table",
+    "title": "Our VC Consulting Plans for Founder & Investors",
+    "description": "We help founders and investors find the right advisory package to accelerate their fundraising",
+    "plans": [
+      {
+        "id": "advisory",
+        "name": "Advisory",
+        "price": 39,
+        "period": "mo",
+        "popular": false,
+        "features": [
+          "Introductory Consultation",
+          "Pitch Deck Feedback",
+          "Funding Readiness Check",
+          "VC Landscape Overview"
+        ],
+        "buttonText": "Get Started"
+      },
+      {
+        "id": "growth",
+        "name": "Growth",
+        "price": 99,
+        "period": "mo",
+        "popular": true,
+        "features": [
+          "Introductory Consultation",
+          "Pitch Deck Feedback",
+          "Funding Readiness Check",
+          "VC Landscape Overview"
+        ],
+        "buttonText": "Get Started"
+      },
+      {
+        "id": "starter",
+        "name": "Starter",
+        "price": 199,
+        "period": "mo",
+        "popular": false,
+        "features": [
+          "Introductory Consultation",
+          "Pitch Deck Feedback",
+          "Funding Readiness Check",
+          "VC Landscape Overview"
+        ],
+        "buttonText": "Get Started"
+      }
+    ]
+  },
+  "testimonials": {
+    "subtitle": "Client Testimonials",
+    "title": "What Our Clients Say About Ventiq",
+    "items": [
+      {
+        "name": "Juan Attwood",
+        "role": "Team Manager",
+        "image": "/images/testi2.jpg",
+        "rating": 5,
+        "text": "VenturEdge guided us through our Series A with expertise and professionalism. Their deal structuring advice saved us from costly mistakes."
+      },
+      {
+        "name": "Esther Howard",
+        "role": "Business Owner",
+        "image": "/images/testi1.png",
+        "rating": 5,
+        "text": "VenturEdge guided us through our Series A with expertise and professionalism. Their deal structuring advice saved us from costly mistakes."
+      },
+      {
+        "name": "Carol Danvers",
+        "role": "Managing Director",
+        "image": "/images/testi3.png",
+        "rating": 5,
+        "text": "The strategic insights and deep industry connections helped us close our funding round faster than expected."
+      }
+    ]
+  },
+  "journey": {
+    "subtitle": "Our Benefits",
+    "title": "You Have Full Control of Your Fundraising Journey",
+    "cards": [
+      {
+        "title": "VC Advisory",
+        "description": "We provide end-to-end management advisory, from LP structuring to execution.",
+        "image": "/images/img1.jpg"
+      },
+      {
+        "title": "Fund Management",
+        "description": "We provide end-to-end management advisory, from LP structuring to execution.",
+        "image": "/images/img2-1.jpg"
+      }
+    ],
+    "tabs": {
+      "mission": {
+        "title": "Our Mission",
+        "description": "We help founders navigate the complex venture capital landscape with expert guidance, from seed funding to Series C and exit planning.",
+        "bullets": ["Protecting your company", "We offer you solutions"]
+      },
+      "vision": {
+        "title": "Our Vision",
+        "description": "To be the premier catalyst connecting visionary venture builders with transformative capital globally.",
+        "bullets": ["Global investor network", "Long-term value creation"]
+      },
+      "philosophy": {
+        "title": "Our Philosophy",
+        "description": "Unbiased advisory, relentless founder alignment, and transparent deal mechanics drive every outcome.",
+        "bullets": ["Alignment of incentives", "Data-driven methodologies"]
+      }
+    }
+  },
+  "featuresGrid": [
+    {
+      "id": 1,
+      "title": "VC Fund Advisory",
+      "description": "Comprehensive venture capital advisory for founders",
+      "icon": "pie-chart"
+    },
+    {
+      "id": 2,
+      "title": "Deal Management",
+      "description": "Comprehensive venture capital advisory for founders",
+      "icon": "shape"
+    },
+    {
+      "id": 3,
+      "title": "Diligence Services",
+      "description": "Comprehensive venture capital advisory for founders",
+      "icon": "credit-card"
+    },
+    {
+      "id": 4,
+      "title": "Investor Relations",
+      "description": "Comprehensive venture capital advisory for founders",
+      "icon": "metaverse"
+    }
+  ],
+  "cta": {
+    "title": "Ready to raise your next round? Let's talk.",
+    "description": "Our venture capital consultants are ready to help you navigate the fundraising landscape, build investor relationships, and close your next round successfully.",
+    "stats": [
+      { "value": 99, "suffix": "%", "label": "Client Satisfaction" },
+      { "value": 67, "suffix": "%", "label": "Portfolio Success" }
+    ],
+    "buttonText": "Contact With Us"
+  },
+  "blog": {
+    "subtitle": "Recent Insights",
+    "title": "Insights from Our Venture Capital Blog",
+    "posts": [
+      {
+        "id": 1,
+        "title": "Navigating Term Sheets: What Every Founder Must Know",
+        "date": "July 6, 2026",
+        "author": "admin",
+        "comments": 0,
+        "image": "/images/blog1-672x448.jpg",
+        "snippet": "Essential clauses in venture term sheets—from liquidation preference to anti-dilution and protective provisions."
+      },
+      {
+        "id": 2,
+        "title": "How to Optimize Your Cap Table Before Series",
+        "date": "July 6, 2026",
+        "author": "admin",
+        "comments": 0,
+        "image": "/images/blog2-672x448.jpg",
+        "snippet": "Prevent excessive dilution, manage option pools, and position your cap table for institutional VC investment."
+      },
+      {
+        "id": 3,
+        "title": "Understanding IRR and MOIC:Key VC Performance",
+        "date": "July 6, 2026",
+        "author": "admin",
+        "comments": 0,
+        "image": "/images/blog3-672x448.jpg",
+        "snippet": "How venture capital partners evaluate internal rate of return and multiple on invested capital across vintages."
+      }
+    ]
+  },
+  "newsletter": {
+    "title": "Subscribe to Newsletter",
+    "description": "everyone with high and useful reward for his/her trading",
+    "placeholder": "Enter your email address...",
+    "buttonText": "Subscribe"
+  },
+  "footer": {
+    "description": "everyone with high and useful reward for his/her trading",
+    "companyLinks": [
+      { "name": "About", "href": "#about" },
+      { "name": "Awards", "href": "#" },
+      { "name": "Contact", "href": "#contact" },
+      { "name": "Expertise", "href": "#services" },
+      { "name": "Blog", "href": "#blog" }
+    ],
+    "servicesLinks": [
+      { "name": "Fund Structuring", "href": "#services" },
+      { "name": "Deal Flow Advisory", "href": "#services" },
+      { "name": "Investor Relations", "href": "#services" },
+      { "name": "Due Diligence", "href": "#services" },
+      { "name": "Exit Strategy", "href": "#services" }
+    ],
+    "contact": {
+      "phone": "+10500-55-900",
+      "email": "Finclix@help.us",
+      "address": "44 Danwers, NY City, USA, 70-102"
+    },
+    "copyright": "Copyright © 2026 ventiq. All Rights Reserved"
+  }
+}

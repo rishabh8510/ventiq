@@ -1,26 +1,159 @@
+@import "../styles/icons/flaticon-set-finance.css";
+@import "../styles/icons/flaticons-common.css";
+@import "../styles/icons/fontawesome.css";
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --theme-color1: #C8F8A9;
+  --theme-color1-bright: #C8F169;
+  --theme-color2: #0B100D;
+  --theme-color3: #0E3A37;
+  --theme-color4: #3B8B8A;
+  --theme-dark-teal: #052221;
+  --theme-card-dark: #0B2523;
+  --theme-bg-light: #F2F5F1;
+  --theme-bg-offwhite: #F8FAF7;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-dm-sans), sans-serif;
+  color: #171717;
+  background-color: #ffffff;
+  font-size: 16px;
+  line-height: 1.9;
+  font-weight: 400;
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-mona-sans), sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Exact Section Heading: Mona Sans, 56px, weight 600, line-height 67.2px */
+.section-heading {
+  font-family: var(--font-mona-sans), sans-serif;
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #0B100D;
+}
+
+.section-heading.text-white {
+  color: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .section-heading {
+    font-size: 44px;
+    line-height: 54px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-heading {
+    font-size: 56px;
+    line-height: 67.2px;
+  }
+}
+
+/* Exact Hero Heading: Mona Sans, 80px, weight 600, line-height 96px */
+.hero-heading {
+  font-family: var(--font-mona-sans), sans-serif;
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .hero-heading {
+    font-size: 58px;
+    line-height: 70px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-heading {
+    font-size: 80px;
+    line-height: 96px;
+  }
+}
+
+/* Exact Card Title: Mona Sans, 24px, weight 600, line-height 33.6px */
+.card-title {
+  font-family: var(--font-mona-sans), sans-serif;
+  font-size: 24px;
+  line-height: 33.6px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* Exact Small Feature Title: Mona Sans, 19.2px, weight 600, line-height 26.88px */
+.feature-title {
+  font-family: var(--font-mona-sans), sans-serif;
+  font-size: 19.2px;
+  line-height: 26.88px;
+  font-weight: 600;
+}
+
+/* Exact Pill Subtitle Badge: Mona Sans, 16px, weight 400/500, letter-spacing 1.6px, line-height 22.4px */
+.ventiq-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 8px 22px;
+  background-color: #F2F5F1;
+  color: #0E3A37;
+  font-family: var(--font-mona-sans), sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22.4px;
+  letter-spacing: 1.6px;
+  text-transform: capitalize;
+  border-radius: 50px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.ventiq-badge::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #0E3A37;
+}
+
+.ventiq-badge-dark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 8px 22px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-family: var(--font-mona-sans), sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22.4px;
+  letter-spacing: 1.6px;
+  text-transform: capitalize;
+  border-radius: 50px;
+  backdrop-filter: blur(8px);
+}
+
+.ventiq-badge-dark::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #C8F8A9;
 }
